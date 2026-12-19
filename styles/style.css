@@ -56,6 +56,16 @@ main {
   margin-bottom: 0.75rem;
 }
 
+.panel h3 {
+  font-weight: 500;
+  font-size: 1.125rem;
+  margin: 1.5rem 0 0.5rem;
+}
+
+.panel h3:first-of-type {
+  margin-top: 0.5rem;
+}
+
 .panel p {
   max-width: 40rem;
   overflow-wrap: break-word;
@@ -64,6 +74,20 @@ main {
 
 .panel .framing strong {
   font-weight: 500;
+}
+
+/* long-form reading: a touch more air between lines and paragraphs. */
+.reflection p {
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+
+.reflection p:last-of-type {
+  margin-bottom: 0;
+}
+
+.project .framing {
+  margin-bottom: 0.5rem;
 }
 
 .panel a {
@@ -81,6 +105,12 @@ main {
 .doc-list li {
   list-style: square;
   margin-left: 1rem;
+}
+
+@media (min-width: 600px) {
+  .panel {
+    padding: 1.5rem;
+  }
 }
 
 .intro {
